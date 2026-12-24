@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 434" width="440" height="434" role="img" aria-labelledby="t d" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Data pipeline</title>
+<desc id="d">REST APIs, web scraping and Kafka feed the Bronze, Silver and Gold layers, which serve Power BI, Streamlit and AI and RAG applications.</desc>
+<style>@media (prefers-reduced-motion: reduce) { .flow { display: none } }</style>
+<g fill="none" stroke="#c3ccd6" stroke-width="1.5">
+<path d="M74 70 C74 96 220 92 220 118"/>
+<path d="M220 70 C220 96 220 92 220 118"/>
+<path d="M366 70 C366 96 220 92 220 118"/>
+<path d="M220 168 L220 192"/>
+<path d="M220 168 L220 192"/>
+<path d="M220 242 L220 266"/>
+<path d="M220 242 L220 266"/>
+<path d="M220 316 C220 342 74 338 74 364"/>
+<path d="M220 316 C220 342 220 338 220 364"/>
+<path d="M220 316 C220 342 366 338 366 364"/>
+</g>
+<g class="flow">
+<circle r="3.5" fill="#1F2194" opacity="0"><animateMotion dur="2s" begin="0.0s" repeatCount="indefinite" path="M74 70 C74 96 220 92 220 118"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle r="3.5" fill="#1F2194" opacity="0"><animateMotion dur="2s" begin="0.65s" repeatCount="indefinite" path="M220 70 C220 96 220 92 220 118"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2s" begin="0.65s" repeatCount="indefinite"/></circle>
+<circle r="3.5" fill="#1F2194" opacity="0"><animateMotion dur="2s" begin="1.3s" repeatCount="indefinite" path="M366 70 C366 96 220 92 220 118"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2s" begin="1.3s" repeatCount="indefinite"/></circle>
+<circle r="3.5" fill="#a8622a" opacity="0"><animateMotion dur="1.2s" begin="0.0s" repeatCount="indefinite" path="M220 168 L220 192"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.2s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle r="3.5" fill="#a8622a" opacity="0"><animateMotion dur="1.2s" begin="0.6s" repeatCount="indefinite" path="M220 168 L220 192"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.2s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle r="3.5" fill="#6e7b88" opacity="0"><animateMotion dur="1.2s" begin="0.0s" repeatCount="indefinite" path="M220 242 L220 266"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.2s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle r="3.5" fill="#6e7b88" opacity="0"><animateMotion dur="1.2s" begin="0.6s" repeatCount="indefinite" path="M220 242 L220 266"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.2s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle r="3.5" fill="#b58100" opacity="0"><animateMotion dur="2s" begin="0.0s" repeatCount="indefinite" path="M220 316 C220 342 74 338 74 364"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle r="3.5" fill="#b58100" opacity="0"><animateMotion dur="2s" begin="0.65s" repeatCount="indefinite" path="M220 316 C220 342 220 338 220 364"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2s" begin="0.65s" repeatCount="indefinite"/></circle>
+<circle r="3.5" fill="#b58100" opacity="0"><animateMotion dur="2s" begin="1.3s" repeatCount="indefinite" path="M220 316 C220 342 366 338 366 364"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2s" begin="1.3s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="8" y="28" width="132" height="42" rx="8" fill="#ffffff" stroke="#d1d9e0"/><text x="74" y="54" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">REST APIs</text>
+<rect x="154" y="28" width="132" height="42" rx="8" fill="#ffffff" stroke="#d1d9e0"/><text x="220" y="54" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Web scraping</text>
+<rect x="300" y="28" width="132" height="42" rx="8" fill="#ffffff" stroke="#d1d9e0"/><text x="366" y="54" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Kafka</text>
+<rect x="60" y="118" width="320" height="50" rx="8" fill="#ffffff" stroke="#a8622a" stroke-width="1.5"/><text x="80" y="149" font-size="17" font-weight="700" fill="#a8622a">Bronze</text><text x="360" y="148" text-anchor="end" font-size="14" fill="#59636e">raw data, as it arrives</text>
+<rect x="60" y="192" width="320" height="50" rx="8" fill="#ffffff" stroke="#6e7b88" stroke-width="1.5"/><text x="80" y="223" font-size="17" font-weight="700" fill="#6e7b88">Silver</text><text x="360" y="222" text-anchor="end" font-size="14" fill="#59636e">cleaned and validated</text>
+<rect x="60" y="266" width="320" height="50" rx="8" fill="#ffffff" stroke="#b58100" stroke-width="1.5"/><text x="80" y="297" font-size="17" font-weight="700" fill="#b58100">Gold</text><text x="360" y="296" text-anchor="end" font-size="14" fill="#59636e">modeled for analysis</text>
+<rect x="8" y="364" width="132" height="42" rx="8" fill="#ffffff" stroke="#d1d9e0"/><text x="74" y="390" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Power BI</text>
+<rect x="154" y="364" width="132" height="42" rx="8" fill="#ffffff" stroke="#d1d9e0"/><text x="220" y="390" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Streamlit</text>
+<rect x="300" y="364" width="132" height="42" rx="8" fill="#ffffff" stroke="#d1d9e0"/><text x="366" y="390" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">AI and RAG</text>
+</svg>
