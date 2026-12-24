@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 434" width="440" height="434" role="img" aria-labelledby="t d" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
 <title id="t">Data pipeline</title>
-<desc id="d">REST APIs, web scraping and Kafka feed the Bronze, Silver and Gold layers, which serve Power BI, Web Apps, and AI and RAG applications.</desc>
+<desc id="d">REST APIs, web scraping and databases feed the Bronze, Silver and Gold layers, which serve Power BI, Web Apps, and AI and RAG applications.</desc>
 <style>@media (prefers-reduced-motion: reduce) { .flow { display: none } }</style>
 <g fill="none" stroke="#3d444d" stroke-width="1.5">
 <path d="M74 70 C74 96 220 92 220 118"/>
@@ -28,7 +28,7 @@
 </g>
 <rect x="8" y="28" width="132" height="42" rx="8" fill="#161b22" stroke="#3d444d"/><text x="74" y="54" text-anchor="middle" font-size="15" font-weight="600" fill="#f0f6fc">REST APIs</text>
 <rect x="154" y="28" width="132" height="42" rx="8" fill="#161b22" stroke="#3d444d"/><text x="220" y="54" text-anchor="middle" font-size="15" font-weight="600" fill="#f0f6fc">Web scraping</text>
-<rect x="300" y="28" width="132" height="42" rx="8" fill="#161b22" stroke="#3d444d"/><text x="366" y="54" text-anchor="middle" font-size="15" font-weight="600" fill="#f0f6fc">Kafka</text>
+<rect x="300" y="28" width="132" height="42" rx="8" fill="#161b22" stroke="#3d444d"/><text x="366" y="54" text-anchor="middle" font-size="15" font-weight="600" fill="#f0f6fc">Databases</text>
 <rect x="60" y="118" width="320" height="50" rx="8" fill="#161b22" stroke="#d08b52" stroke-width="1.5"/><text x="80" y="149" font-size="17" font-weight="700" fill="#d08b52">Bronze</text><text x="360" y="148" text-anchor="end" font-size="14" fill="#9198a1">raw data, as it arrives</text>
 <rect x="60" y="192" width="320" height="50" rx="8" fill="#161b22" stroke="#b4bec9" stroke-width="1.5"/><text x="80" y="223" font-size="17" font-weight="700" fill="#b4bec9">Silver</text><text x="360" y="222" text-anchor="end" font-size="14" fill="#9198a1">cleaned and validated</text>
 <rect x="60" y="266" width="320" height="50" rx="8" fill="#161b22" stroke="#e3b341" stroke-width="1.5"/><text x="80" y="297" font-size="17" font-weight="700" fill="#e3b341">Gold</text><text x="360" y="296" text-anchor="end" font-size="14" fill="#9198a1">modeled for analysis</text>
