@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 434" width="440" height="434" role="img" aria-labelledby="t d" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
 <title id="t">Data pipeline</title>
-<desc id="d">REST APIs, web scraping and Kafka feed the Bronze, Silver and Gold layers, which serve Power BI, Streamlit and AI and RAG applications.</desc>
+<desc id="d">REST APIs, web scraping and Kafka feed the Bronze, Silver and Gold layers, which serve Power BI, Web Apps, and AI and RAG applications.</desc>
 <style>@media (prefers-reduced-motion: reduce) { .flow { display: none } }</style>
 <g fill="none" stroke="#c3ccd6" stroke-width="1.5">
 <path d="M74 70 C74 96 220 92 220 118"/>
@@ -33,6 +33,6 @@
 <rect x="60" y="192" width="320" height="50" rx="8" fill="#ffffff" stroke="#6e7b88" stroke-width="1.5"/><text x="80" y="223" font-size="17" font-weight="700" fill="#6e7b88">Silver</text><text x="360" y="222" text-anchor="end" font-size="14" fill="#59636e">cleaned and validated</text>
 <rect x="60" y="266" width="320" height="50" rx="8" fill="#ffffff" stroke="#b58100" stroke-width="1.5"/><text x="80" y="297" font-size="17" font-weight="700" fill="#b58100">Gold</text><text x="360" y="296" text-anchor="end" font-size="14" fill="#59636e">modeled for analysis</text>
 <rect x="8" y="364" width="132" height="42" rx="8" fill="#ffffff" stroke="#d1d9e0"/><text x="74" y="390" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Power BI</text>
-<rect x="154" y="364" width="132" height="42" rx="8" fill="#ffffff" stroke="#d1d9e0"/><text x="220" y="390" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Streamlit</text>
+<rect x="154" y="364" width="132" height="42" rx="8" fill="#ffffff" stroke="#d1d9e0"/><text x="220" y="390" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Web Apps</text>
 <rect x="300" y="364" width="132" height="42" rx="8" fill="#ffffff" stroke="#d1d9e0"/><text x="366" y="390" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">AI and RAG</text>
 </svg>

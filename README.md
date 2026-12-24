@@ -59,7 +59,7 @@ I work mostly at the intersection of data and automation. ETL pipelines, BigQuer
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
-  <img alt="Data pipeline: REST APIs, web scraping and Kafka feed Bronze, Silver and Gold layers, which serve Power BI, Streamlit and AI and RAG applications" src="assets/pipeline-light.svg" width="440">
+  <img alt="Data pipeline: REST APIs, web scraping and Kafka feed Bronze, Silver and Gold layers, which serve Power BI, Web Apps, and AI and RAG applications" src="assets/pipeline-light.svg" width="440">
 </picture>
 
 </td>
