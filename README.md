@@ -4,7 +4,7 @@
 
 ### Data Engineer & Automation Developer
 
-*Building data pipelines, automation systems, and AI-assisted workflows — turning raw data into decisions and ideas into working software.*
+*Building data pipelines, automation systems, and AI-assisted workflows. Turning raw data into decisions and ideas into working software.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diogo-oike-kanefuku-23639b223/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diogooikejapan@gmail.com)
